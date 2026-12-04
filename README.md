@@ -1,4 +1,7 @@
-# surgical_instruments
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.svg">
+  <img alt="surgical_instruments: a YOLOv5 detector for surgical instruments." src=".github/readme/hero-light.svg">
+</picture>
 
 Detects surgical instruments in images with a YOLOv5 model fine-tuned from `yolov5s.pt`.
 
